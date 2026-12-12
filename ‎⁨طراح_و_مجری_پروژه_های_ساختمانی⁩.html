@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مهدی علیشاه | طراح و مجری پروژه‌های ساختمانی</title>
+  <meta name="description" content="مهدی علیشاه - طراح و مجری پروژه‌های ساختمانی (طراحی، نظارت، اجرا) - مجریان: مهدی علیشاه و محمد سعید الماسی - آدرس دفتر: استادان، کوی ۱۷" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Vazirmatn Font for Clean Modern Persian Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind Custom Theme Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Vazirmatn', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0a0b0d',
+            charcoal: '#121415',
+            slateDark: '#181A1B',
+            emeraldBrand: '#138D75',
+            emeraldLight: '#19b394',
+            cream: '#f4f0e8',
+            muted: '#9b968d',
+            bronze: '#c89d6c',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base Styles & Smooth Transitions */
+    html, body {
+      font-family: 'Vazirmatn', system-ui, sans-serif;
+      background-color: #0a0b0d;
+      color: #f4f0e8;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Ken Burns zoom effect for active hero slide */
+    @keyframes kenBurns {
+      0% {
+        transform: scale(1.02);
+      }
+      100% {
+        transform: scale(1.1);
+      }
+    }
+
+    .hero-bg-active {
+      opacity: 1 !important;
+      animation: kenBurns 12s ease-out forwards;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0a0b0d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #272b33;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #138D75;
+    }
+
+    /* Glassmorphism utility */
+    .glass-panel {
+      background: rgba(18, 20, 21, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Blueprint glowing zone transition */
+    .bp-zone {
+      transition: fill 0.6s ease, stroke 0.6s ease, opacity 0.6s ease;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-cream antialiased selection:bg-emeraldBrand selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY MINIMAL TOP NAVIGATION BAR (NO LOGO BOX)                       -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-white/5 bg-obsidian/85 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Name & Subtitle (Typography Only - No Logo Box) -->
+      <a href="#stages-hero" class="flex flex-col group focus:outline-none min-w-0">
+        <span class="text-base sm:text-lg font-black tracking-tight text-cream group-hover:text-emeraldLight transition-colors truncate">
+          مهدی علیشاه
+        </span>
+        <span class="text-[11px] sm:text-xs text-muted font-medium truncate">
+          طراح و مجری پروژه‌های ساختمانی
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#stages-hero" class="hover:text-cream transition-colors py-1">مراحل ساخت</a>
+        <a href="#services" class="hover:text-cream transition-colors py-1">خدمات ما</a>
+        <a href="#projects" class="hover:text-cream transition-colors py-1">پروژه‌ها</a>
+        <a href="#about" class="hover:text-cream transition-colors py-1">مجریان و تیم</a>
+        <a href="#contact" class="hover:text-cream transition-colors py-1">تماس</a>
+      </nav>
+
+      <!-- Left Actions: Phone Quick Call + Consultation CTA -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="tel:09142686863" class="hidden lg:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold text-cream/90 bg-white/5 hover:bg-white/10 border border-white/10 transition-all">
+          <svg class="w-3.5 h-3.5 text-emeraldLight" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+          </svg>
+          <span dir="ltr" class="inline-block">0914-268-6863</span>
+        </a>
+
+        <button onclick="openConsultationModal()" class="px-3.5 sm:px-5 py-2.5 rounded-xl bg-emeraldBrand hover:bg-emeraldLight text-white text-xs sm:text-sm font-bold shadow-lg shadow-emeraldBrand/25 transition-all active:scale-95 cursor-pointer">
+          درخواست مشاوره
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="منوی موبایل" class="md:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-cream hover:bg-white/10 cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-charcoal/95 backdrop-blur-xl px-4 py-4 space-y-2">
+      <a href="#stages-hero" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-cream hover:bg-white/5">مراحل ساخت</a>
+      <a href="#services" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-cream hover:bg-white/5">خدمات ما (طراحی، نظارت، اجرا)</a>
+      <a href="#projects" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-cream hover:bg-white/5">نمونه پروژه‌ها</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-cream hover:bg-white/5">مجریان و درباره ما</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-cream hover:bg-white/5">تماس و آدرس</a>
+      <div class="pt-2 border-t border-white/10 space-y-1.5 px-4 py-2 text-xs text-muted">
+        <div class="text-cream/90 font-semibold">مجریان: مهدی علیشاه و محمد سعید الماسی</div>
+        <div class="flex items-center justify-between">
+          <span>دفتر: استادان، کوی ۱۷</span>
+          <a href="tel:09142686863" class="text-emeraldLight font-bold"><span dir="ltr" class="inline-block">0914-268-6863</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE HERO: STEP-BY-STEP CONSTRUCTION SHOWCASE (SOLIDA STYLE)    -->
+  <!-- ===================================================================== -->
+  <section id="stages-hero" class="relative min-h-screen w-full pt-20 flex flex-col justify-between overflow-hidden bg-obsidian">
+    
+    <!-- Dynamic Background Images Container -->
+    <div id="hero-backgrounds" class="absolute inset-0 z-0 pointer-events-none">
+      <!-- Stage 0: Foundations -->
+      <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.src='https://placehold.co/1920x1080/121415/138D75?text=Foundations'"
+           alt="پی‌ریزی و فونداسیون"
+           class="hero-bg-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" data-stage="0" />
+      <!-- Stage 1: Structure -->
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.src='https://placehold.co/1920x1080/121415/138D75?text=Structure'"
+           alt="اسکلت و سازه"
+           class="hero-bg-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" data-stage="1" />
+      <!-- Stage 2: Roof & Brick -->
+      <img src="https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.src='https://placehold.co/1920x1080/121415/138D75?text=Masonry'"
+           alt="سفت‌کاری و سقف"
+           class="hero-bg-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" data-stage="2" />
+      <!-- Stage 3: Facade & Finishes -->
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.src='https://placehold.co/1920x1080/121415/138D75?text=Facade'"
+           alt="نما و نازک‌کاری"
+           class="hero-bg-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" data-stage="3" />
+      <!-- Stage 4: Interiors & Living -->
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.src='https://placehold.co/1920x1080/121415/138D75?text=Interiors'"
+           alt="طراحی داخلی"
+           class="hero-bg-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" data-stage="4" />
+      <!-- Stage 5: Handover -->
+      <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.src='https://placehold.co/1920x1080/121415/138D75?text=Handover'"
+           alt="تحویل کلید"
+           class="hero-bg-img absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-1000" data-stage="5" />
+
+      <!-- Cinematic Dark Gradient Vignettes for Crisp Legibility -->
+      <div class="absolute inset-0 bg-gradient-to-l from-obsidian/95 via-obsidian/70 to-obsidian/35"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/60"></div>
+    </div>
+
+    <!-- Main Hero Foreground Content -->
+    <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 my-auto py-10 lg:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        
+        <!-- Right Column: Stage Narrative & Editorial Headline -->
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+          <!-- Stage Eyebrow Pill -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full glass-panel text-xs font-semibold tracking-wide text-emeraldLight">
+            <span class="w-2 h-2 rounded-full bg-emeraldLight animate-pulse"></span>
+            <span id="hero-eyebrow">مرحله ۰۱ — پی‌ریزی و فونداسیون</span>
+          </div>
+
+          <!-- Dynamic Main Headline -->
+          <h1 id="hero-title" class="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.2] tracking-tight text-cream transition-all duration-500">
+            هر خانه از خاک و ریشه آغاز می‌شود.
+          </h1>
+
+          <!-- Dynamic Subtitle -->
+          <p id="hero-desc" class="text-sm sm:text-base lg:text-lg text-cream/80 max-w-xl leading-relaxed font-normal transition-all duration-500">
+            خاک‌برداری اصولی، آرماتوربندی مهندسی و بتن‌ریزی استاندارد؛ زیربنای مستحکمی که امنیت و ماندگاری بنای شما را برای نسل‌ها تضمین می‌کند.
+          </p>
+
+          <!-- Executors Badge in Hero -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-2xl bg-slateDark/90 border border-emeraldBrand/35 text-xs sm:text-sm font-bold text-cream">
+            <span class="w-2 h-2 rounded-full bg-emeraldBrand"></span>
+            <span>مجریان: مهدی علیشاه و محمد سعید الماسی</span>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <button onclick="openConsultationModal()" class="px-6 py-3.5 rounded-2xl bg-emeraldBrand hover:bg-emeraldLight text-white text-sm font-bold shadow-xl shadow-emeraldBrand/25 transition-all flex items-center gap-2 cursor-pointer">
+              <span>درخواست مشاوره و بازدید</span>
+              <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+
+            <a href="#projects" class="px-6 py-3.5 rounded-2xl glass-panel hover:bg-white/10 text-cream text-sm font-semibold transition-all">
+              مشاهده نمونه پروژه‌ها
+            </a>
+
+            <!-- Auto-Play / Step Controls -->
+            <div class="flex items-center gap-1.5 mr-auto sm:mr-2 glass-panel p-1.5 rounded-2xl">
+              <button onclick="prevStage()" aria-label="مرحله قبلی" class="p-2 rounded-xl hover:bg-white/10 text-cream/80 hover:text-white transition-colors cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <button id="autoplay-btn" onclick="toggleAutoplay()" aria-label="پخش خودکار مراحل" class="px-2.5 py-1.5 rounded-xl text-[11px] font-semibold text-emeraldLight hover:bg-white/10 transition-colors cursor-pointer">
+                توقف خودکار
+              </button>
+              <button onclick="nextStage()" aria-label="مرحله بعدی" class="p-2 rounded-xl hover:bg-white/10 text-cream/80 hover:text-white transition-colors cursor-pointer">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Left Column: Interactive Live Architectural Floorplan Blueprint Widget -->
+        <div class="lg:col-span-5 flex lg:justify-end">
+          <div class="glass-panel rounded-2xl p-4 sm:p-5 w-full max-w-sm shadow-2xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-3 gap-2">
+              <div class="min-w-0">
+                <div class="text-[11px] text-muted font-medium">پلان معماری و وضعیت پیشرفت</div>
+                <div id="bp-zone-label" class="text-xs font-bold text-cream mt-0.5 truncate">بخش فعال: فونداسیون و شالوده</div>
+              </div>
+              <span id="bp-badge" class="px-2.5 py-1 rounded-lg bg-emeraldBrand/20 border border-emeraldBrand/40 text-emeraldLight text-xs font-extrabold shrink-0">
+                ۰۲٪ تکمیل
+              </span>
+            </div>
+
+            <!-- Interactive SVG Architectural Floorplan -->
+            <div class="relative bg-obsidian/80 rounded-xl p-3 border border-white/5">
+              <svg viewBox="0 0 280 165" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Grid Lines -->
+                <path d="M0 33H280M0 66H280M0 99H280M0 132H280M56 0V165M112 0V165M168 0V165M224 0V165" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+                
+                <!-- Zone 1: Foundation & Main Footprint -->
+                <rect id="bp-z1" x="18" y="18" width="244" height="128" rx="4" class="bp-zone" fill="rgba(19, 141, 117, 0.22)" stroke="#138D75" stroke-width="2"/>
+                
+                <!-- Zone 2: Structural Columns & Living Wing -->
+                <rect id="bp-z2" x="26" y="26" width="110" height="68" rx="2" class="bp-zone" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+                
+                <!-- Zone 3: Bedrooms & Roof Slab -->
+                <rect id="bp-z3" x="144" y="26" width="110" height="68" rx="2" class="bp-zone" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+                
+                <!-- Zone 4: Facade & Terrace -->
+                <rect id="bp-z4" x="26" y="102" width="145" height="36" rx="2" class="bp-zone" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+                
+                <!-- Zone 5: Entrance & Courtyard / Pool -->
+                <rect id="bp-z5" x="179" y="102" width="75" height="36" rx="2" class="bp-zone" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+
+                <!-- Architectural Structural Pillars -->
+                <circle cx="26" cy="26" r="3" fill="#c89d6c"/>
+                <circle cx="136" cy="26" r="3" fill="#c89d6c"/>
+                <circle cx="254" cy="26" r="3" fill="#c89d6c"/>
+                <circle cx="26" cy="138" r="3" fill="#c89d6c"/>
+                <circle cx="171" cy="138" r="3" fill="#c89d6c"/>
+                <circle cx="254" cy="138" r="3" fill="#c89d6c"/>
+                
+                <!-- Labels inside blueprint -->
+                <text x="81" y="63" text-anchor="middle" fill="#f4f0e8" font-size="9" font-family="Vazirmatn">پذیرایی و سازه اصلی</text>
+                <text x="199" y="63" text-anchor="middle" fill="#f4f0e8" font-size="9" font-family="Vazirmatn">فضای خصوصی و سقف</text>
+                <text x="98" y="123" text-anchor="middle" fill="#f4f0e8" font-size="8.5" font-family="Vazirmatn">نمای مدرن و تراس</text>
+                <text x="216" y="123" text-anchor="middle" fill="#f4f0e8" font-size="8.5" font-family="Vazirmatn">ورودی و محوطه</text>
+              </svg>
+            </div>
+
+            <!-- Strictly Labeled Bottom Bar -->
+            <div class="mt-3 pt-2.5 border-t border-white/5 flex items-center justify-between text-[11px] text-muted gap-2">
+              <span>محل اجرا: گلشهر-امامزاده</span>
+              <span class="text-cream/80 font-medium">نظارت مهندسی مستقیم</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom SOLIDA-Style Progress & Stage Selector Bar -->
+    <div class="relative z-10 border-t border-white/10 bg-obsidian/90 backdrop-blur-xl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          
+          <!-- Left Metrics Counter (Days / Completion / Stage) -->
+          <div class="flex items-center gap-6 sm:gap-10">
+            <div>
+              <div class="text-[10px] uppercase tracking-wider text-muted">روز پروژه</div>
+              <div id="metric-day" class="text-xl sm:text-2xl font-black text-cream mt-0.5">۰۰۱</div>
+            </div>
+            <div class="h-8 w-px bg-white/10"></div>
+            <div>
+              <div class="text-[10px] uppercase tracking-wider text-muted">درصد پیشرفت</div>
+              <div id="metric-percent" class="text-xl sm:text-2xl font-black text-emeraldLight mt-0.5">۰۲٪</div>
+            </div>
+            <div class="h-8 w-px bg-white/10"></div>
+            <div>
+              <div class="text-[10px] uppercase tracking-wider text-muted">فاز اجرایی</div>
+              <div id="metric-phase" class="text-sm sm:text-base font-bold text-cream mt-1">پی‌ریزی و فونداسیون</div>
+            </div>
+          </div>
+
+          <!-- Interactive Stage Stepper Pills -->
+          <div id="stage-tabs" class="grid grid-cols-3 sm:grid-cols-6 gap-2 w-full lg:w-auto">
+            <button onclick="setStage(0)" data-tab="0" class="stage-tab px-3 py-2 rounded-xl text-xs font-bold border transition-all text-center cursor-pointer">
+              ۰۱. فونداسیون
+            </button>
+            <button onclick="setStage(1)" data-tab="1" class="stage-tab px-3 py-2 rounded-xl text-xs font-bold border transition-all text-center cursor-pointer">
+              ۰۲. اسکلت
+            </button>
+            <button onclick="setStage(2)" data-tab="2" class="stage-tab px-3 py-2 rounded-xl text-xs font-bold border transition-all text-center cursor-pointer">
+              ۰۳. سفت‌کاری
+            </button>
+            <button onclick="setStage(3)" data-tab="3" class="stage-tab px-3 py-2 rounded-xl text-xs font-bold border transition-all text-center cursor-pointer">
+              ۰۴. نما و سقف
+            </button>
+            <button onclick="setStage(4)" data-tab="4" class="stage-tab px-3 py-2 rounded-xl text-xs font-bold border transition-all text-center cursor-pointer">
+              ۰۵. طراحی داخلی
+            </button>
+            <button onclick="setStage(5)" data-tab="5" class="stage-tab px-3 py-2 rounded-xl text-xs font-bold border transition-all text-center cursor-pointer">
+              ۰۶. تحویل کلید
+            </button>
+          </div>
+        </div>
+
+        <!-- Continuous Visual Progress Line -->
+        <div class="w-full h-1 bg-white/10 rounded-full mt-4 overflow-hidden">
+          <div id="progress-line" class="h-full bg-gradient-to-l from-emeraldLight to-emeraldBrand transition-all duration-700 rounded-full" style="width: 16.6%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SERVICES SECTION: طراحی، نظارت، اجرا (WHAT WE DO)                      -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-20 lg:py-28 bg-charcoal relative border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div class="space-y-3">
+          <span class="text-xs font-bold tracking-widest text-emeraldLight uppercase">خدمات تخصصی ما</span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-cream">
+            طراحی، نظارت، اجرا.
+          </h2>
+        </div>
+        <p class="text-sm sm:text-base text-muted max-w-md leading-relaxed">
+          از نخستین اتودهای معماری و محاسبات سازه تا نظارت دقیق کارگاهی و تحویل کلید؛ تمامی مراحل ساخت‌وساز شما زیر یک سقف با بالاترین استاندارد انجام می‌شود.
+        </p>
+      </div>
+
+      <!-- 4 Core Services Card Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Card 1: طراحی (Design) -->
+        <div class="group relative rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/60 transition-all duration-500 flex flex-col justify-between min-h-[380px]">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+               onerror="this.src='https://placehold.co/600x800/181A1B/138D75?text=Design'"
+               alt="طراحی معماری"
+               class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 group-hover:opacity-45 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-transparent"></div>
+
+          <div class="relative z-10 p-6 flex justify-between items-start">
+            <span class="w-10 h-10 rounded-2xl bg-emeraldBrand/20 border border-emeraldBrand/40 text-emeraldLight flex items-center justify-center font-black text-sm">
+              ۰۱
+            </span>
+            <span class="px-3 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-cream/90">
+              معماری و سازه
+            </span>
+          </div>
+
+          <div class="relative z-10 p-6 space-y-3">
+            <h3 class="text-2xl font-extrabold text-cream">طراحی معماری و داخلی</h3>
+            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed">
+              طراحی پلان‌های بهینه، نمای مدرن و کلاسیک، مدل‌سازی سه‌بعدی (3D) و طراحی دکوراسیون داخلی منطبق با سلیقه و بودجه کارفرما.
+            </p>
+            <button onclick="openConsultationModal('طراحی معماری و داخلی')" class="pt-2 inline-flex items-center gap-1.5 text-xs font-bold text-emeraldLight group-hover:translate-x-[-4px] transition-transform cursor-pointer">
+              <span>مشاوره طراحی</span>
+              <span>←</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: نظارت (Supervision) -->
+        <div class="group relative rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/60 transition-all duration-500 flex flex-col justify-between min-h-[380px]">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80"
+               onerror="this.src='https://placehold.co/600x800/181A1B/138D75?text=Supervision'"
+               alt="نظارت مهندسی"
+               class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 group-hover:opacity-45 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-transparent"></div>
+
+          <div class="relative z-10 p-6 flex justify-between items-start">
+            <span class="w-10 h-10 rounded-2xl bg-emeraldBrand/20 border border-emeraldBrand/40 text-emeraldLight flex items-center justify-center font-black text-sm">
+              ۰۲
+            </span>
+            <span class="px-3 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-cream/90">
+              کنترل کیفیت
+            </span>
+          </div>
+
+          <div class="relative z-10 p-6 space-y-3">
+            <h3 class="text-2xl font-extrabold text-cream">نظارت عالیه و کارگاهی</h3>
+            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed">
+              کنترل مستمر کیفیت مصالح، نظارت فنی بر اجرای اسکلت، تأسیسات و نازک‌کاری مطابق با مقررات ملی ساختمان و جلوگیری از هزینه‌های اضافی.
+            </p>
+            <button onclick="openConsultationModal('نظارت مهندسی پروژه')" class="pt-2 inline-flex items-center gap-1.5 text-xs font-bold text-emeraldLight group-hover:translate-x-[-4px] transition-transform cursor-pointer">
+              <span>درخواست ناظر مقیم</span>
+              <span>←</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3: اجرا (Execution) -->
+        <div class="group relative rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/60 transition-all duration-500 flex flex-col justify-between min-h-[380px]">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+               onerror="this.src='https://placehold.co/600x800/181A1B/138D75?text=Execution'"
+               alt="اجرای پروژه‌های ساختمانی"
+               class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 group-hover:opacity-45 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-transparent"></div>
+
+          <div class="relative z-10 p-6 flex justify-between items-start">
+            <span class="w-10 h-10 rounded-2xl bg-emeraldBrand/20 border border-emeraldBrand/40 text-emeraldLight flex items-center justify-center font-black text-sm">
+              ۰۳
+            </span>
+            <span class="px-3 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-cream/90">
+              صفر تا صد
+            </span>
+          </div>
+
+          <div class="relative z-10 p-6 space-y-3">
+            <h3 class="text-2xl font-extrabold text-cream">اجرای پروژه‌های ساختمانی</h3>
+            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed">
+              مدیریت پیمان و اجرای کامل ساختمان‌های مسکونی، ویلایی و تجاری از گودبرداری و فونداسیون تا نما، تأسیسات و تحویل کلید.
+            </p>
+            <button onclick="openConsultationModal('اجرای صفر تا صد پروژه')" class="pt-2 inline-flex items-center gap-1.5 text-xs font-bold text-emeraldLight group-hover:translate-x-[-4px] transition-transform cursor-pointer">
+              <span>برآورد هزینه ساخت</span>
+              <span>←</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 4: بازسازی و نوسازی (Renovation) -->
+        <div class="group relative rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/60 transition-all duration-500 flex flex-col justify-between min-h-[380px]">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+               onerror="this.src='https://placehold.co/600x800/181A1B/138D75?text=Renovation'"
+               alt="بازسازی و دکوراسیون"
+               class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 group-hover:opacity-45 transition-all duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-transparent"></div>
+
+          <div class="relative z-10 p-6 flex justify-between items-start">
+            <span class="w-10 h-10 rounded-2xl bg-bronze/20 border border-bronze/40 text-bronze flex items-center justify-center font-black text-sm">
+              ۰۴
+            </span>
+            <span class="px-3 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-cream/90">
+              نوسازی مدرن
+            </span>
+          </div>
+
+          <div class="relative z-10 p-6 space-y-3">
+            <h3 class="text-2xl font-extrabold text-cream">بازسازی و ارتقای فضا</h3>
+            <p class="text-xs sm:text-sm text-cream/75 leading-relaxed">
+              تبدیل واحدهای مسکونی و اداری قدیمی به فضاهای مدرن، نورگیر و کاربردی با استفاده از متریال‌های روز و اجرای تمیز و سریع.
+            </p>
+            <button onclick="openConsultationModal('بازسازی و نوسازی')" class="pt-2 inline-flex items-center gap-1.5 text-xs font-bold text-bronze group-hover:translate-x-[-4px] transition-transform cursor-pointer">
+              <span>مشاوره بازسازی</span>
+              <span>←</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- ABOUT & EXECUTORS SECTION ("مجریان: مهدی علیشاه و محمد سعید الماسی")  -->
+  <!-- ===================================================================== -->
+  <section id="about" class="relative py-20 lg:py-28 bg-obsidian overflow-hidden border-t border-white/5">
+    <!-- Subtle Architectural Background -->
+    <div class="absolute inset-0 opacity-20 pointer-events-none">
+      <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1920&q=80"
+           onerror="this.style.display='none'"
+           alt="پس‌زمینه معماری"
+           class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-b from-obsidian via-obsidian/80 to-obsidian"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Editorial Story & Executors Highlight -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldBrand/15 border border-emeraldBrand/30 text-emeraldLight text-xs font-bold">
+            تعهد مهندسی و شفافیت مالی
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight text-cream">
+            کیفیت ماندگار، از نقشه تا کلید.
+          </h2>
+
+          <p class="text-sm sm:text-base text-cream/80 leading-relaxed">
+            در مجموعه <strong class="text-cream">«طراح و مجری پروژه‌های ساختمانی»</strong> باور داریم که هر پروژه ساختمانی ترکیبی از هنر معماری، دقت مهندسی و مدیریت هوشمند منابع است. حضور مستقیم تیم طراحی، ناظران مجرب و اکیپ‌های اجرایی متخصص در کنار شما، باعث می‌شود پروژه بدون اتلاف وقت و هزینه، دقیقاً مطابق با نقشه‌های مصوب به ثمر برسد.
+          </p>
+
+          <!-- Prominent Executors Card -->
+          <div class="p-5 rounded-2xl bg-slateDark border border-emeraldBrand/40 space-y-1.5">
+            <div class="text-[11px] font-bold text-emeraldLight uppercase tracking-wide">مدیریت و اجرای مستقیم پروژه‌ها</div>
+            <div class="text-base sm:text-lg font-black text-cream">
+              مجریان: مهدی علیشاه و محمد سعید الماسی
+            </div>
+            <p class="text-xs text-muted">
+              همراهی مستقیم از مرحله طراحی و برآورد تا نظارت کارگاهی و تحویل نهایی پروژه
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+            <div class="flex items-start gap-3 p-4 rounded-2xl glass-panel">
+              <div class="w-9 h-9 rounded-xl bg-emeraldBrand/20 text-emeraldLight flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm font-bold text-cream">قرارداد شفاف و زمان‌بندی دقیق</div>
+                <div class="text-xs text-muted mt-1">گزارش‌دهی مرحله‌به‌مرحله پیشرفت فیزیکی و مالی پروژه</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3 p-4 rounded-2xl glass-panel">
+              <div class="w-9 h-9 rounded-xl bg-emeraldBrand/20 text-emeraldLight flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm font-bold text-cream">استانداردهای روز معماری</div>
+                <div class="text-xs text-muted mt-1">بهره‌گیری از متریال‌های باکیفیت و جزئیات اجرایی مدرن</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Architectural Metric Cards -->
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4 sm:gap-6">
+          <div class="p-6 sm:p-8 rounded-3xl glass-panel border-t-2 border-t-emeraldBrand">
+            <div class="text-3xl sm:text-5xl font-black text-cream">۱۰۰٪</div>
+            <div class="text-sm font-bold text-emeraldLight mt-2">نظارت مستقیم مهندسی</div>
+            <p class="text-xs text-muted mt-2 leading-relaxed">کنترل کامل تمام مراحل از فونداسیون تا نازک‌کاری</p>
+          </div>
+
+          <div class="p-6 sm:p-8 rounded-3xl glass-panel border-t-2 border-t-bronze">
+            <div class="text-3xl sm:text-5xl font-black text-cream">۳ رکن</div>
+            <div class="text-sm font-bold text-bronze mt-2">طراحی، نظارت، اجرا</div>
+            <p class="text-xs text-muted mt-2 leading-relaxed">هماهنگی کامل میان تیم طراح و مجری بدون واسطه</p>
+          </div>
+
+          <div class="p-6 sm:p-8 rounded-3xl glass-panel">
+            <div class="text-3xl sm:text-5xl font-black text-cream">۰ تا ۱۰۰</div>
+            <div class="text-sm font-bold text-cream/90 mt-2">تحویل کلید پروژه</div>
+            <p class="text-xs text-muted mt-2 leading-relaxed">مدیریت پیمان و اجرای کامل پروژه‌های مسکونی و ویلایی</p>
+          </div>
+
+          <div class="p-6 sm:p-8 rounded-3xl glass-panel">
+            <div class="text-3xl sm:text-5xl font-black text-emeraldLight">حضوری</div>
+            <div class="text-sm font-bold text-cream/90 mt-2">بازدید و مشاوره فنی</div>
+            <p class="text-xs text-muted mt-2 leading-relaxed">دفتر فنی: استادان، کوی ۱۷ — پاسخگویی مستقیم</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- CURATED PROJECTS GALLERY                                              -->
+  <!-- ===================================================================== -->
+  <section id="projects" class="py-20 lg:py-28 bg-charcoal border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold tracking-widest text-emeraldLight uppercase">نمونه کارها و پروژه‌ها</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-cream mt-2">فضاهایی که خلق کرده‌ایم</h2>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterProjects('all', this)" class="proj-filter px-4 py-2 rounded-xl text-xs font-bold bg-emeraldBrand text-white transition-all cursor-pointer">همه پروژه‌ها</button>
+          <button onclick="filterProjects('residential', this)" class="proj-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/5 text-muted hover:text-cream transition-all cursor-pointer">ساختمان مسکونی</button>
+          <button onclick="filterProjects('interior', this)" class="proj-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/5 text-muted hover:text-cream transition-all cursor-pointer">طراحی داخلی</button>
+          <button onclick="filterProjects('villa', this)" class="proj-filter px-4 py-2 rounded-xl text-xs font-bold bg-white/5 text-muted hover:text-cream transition-all cursor-pointer">ویلایی و مدرن</button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Project 1 -->
+        <article data-category="residential" class="project-card group rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/50 transition-all">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+                 onerror="this.src='https://placehold.co/800x600/181A1B/138D75?text=Project+1'"
+                 alt="ساختمان مسکونی گلشهر-امامزاده"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-[11px] font-bold text-emeraldLight border border-emeraldBrand/30">
+              طراحی، نظارت و اجرا
+            </div>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="flex items-center justify-between text-xs text-muted">
+              <span>محل اجرا: گلشهر-امامزاده</span>
+              <span>متراژ: ۶۸۰ مترمربع</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-cream">پروژه مسکونی مدرن گلشهر-امامزاده</h3>
+            <p class="text-xs text-muted leading-relaxed">
+              اجرای اسکلت بتنی، نمای ترکیبی سنگ و چوب ترمووود به همراه طراحی داخلی مینیمال.
+            </p>
+            <div class="pt-2 border-t border-white/5 text-[11px] font-semibold text-emeraldLight">
+              مجریان: مهدی علیشاه و محمد سعید الماسی
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-category="interior" class="project-card group rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/50 transition-all">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+                 onerror="this.src='https://placehold.co/800x600/181A1B/138D75?text=Project+2'"
+                 alt="طراحی داخلی و بازسازی"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-[11px] font-bold text-bronze border border-bronze/30">
+              طراحی داخلی و اجرا
+            </div>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="flex items-center justify-between text-xs text-muted">
+              <span>واحد مسکونی لوکس</span>
+              <span>متراژ: ۲۴۰ مترمربع</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-cream">طراحی داخلی و نورپردازی مدرن</h3>
+            <p class="text-xs text-muted leading-relaxed">
+              طراحی نشیمن یکپارچه با متریال طبیعی، نورپردازی خطی مخفی و اجرای دقیق جزئیات چوب و سنگ.
+            </p>
+            <div class="pt-2 border-t border-white/5 text-[11px] font-semibold text-emeraldLight">
+              مجریان: مهدی علیشاه و محمد سعید الماسی
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-category="villa" class="project-card group rounded-3xl overflow-hidden bg-slateDark border border-white/10 hover:border-emeraldBrand/50 transition-all">
+          <div class="relative h-64 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+                 onerror="this.src='https://placehold.co/800x600/181A1B/138D75?text=Project+3'"
+                 alt="ویلای دوبلکس مدرن"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-[11px] font-bold text-emeraldLight border border-emeraldBrand/30">
+              اجرای صفر تا صد
+            </div>
+          </div>
+          <div class="p-6 space-y-2.5">
+            <div class="flex items-center justify-between text-xs text-muted">
+              <span>پروژه ویلایی دوبلکس</span>
+              <span>متراژ: ۴۵۰ مترمربع</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-cream">ویلای مدرن با محوطه‌سازی و استخر</h3>
+            <p class="text-xs text-muted leading-relaxed">
+              طراحی معماری، نظارت سازه‌ای و اجرای کامل بنای دوبلکس با پنجره‌های قدی و محوطه سبز.
+            </p>
+            <div class="pt-2 border-t border-white/5 text-[11px] font-semibold text-emeraldLight">
+              مجریان: مهدی علیشاه و محمد سعید الماسی
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MONUMENTAL FOOTER & DIRECT CONSULTATION (MOBILE-FIRST RESPONSIVE)     -->
+  <!-- ===================================================================== -->
+  <footer id="contact" class="relative bg-obsidian pt-20 pb-12 border-t border-white/10 overflow-x-hidden max-w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full box-border">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 pb-16 border-b border-white/10">
+        
+        <!-- Right Column: Headline & Official Contact Info Card -->
+        <div class="lg:col-span-6 space-y-6 sm:space-y-8 min-w-0">
+          <div class="space-y-4">
+            <span class="text-xs font-bold tracking-widest text-emeraldLight uppercase">شروع همکاری</span>
+            <h2 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight text-cream break-words">
+              بیایید پروژه شما را بسازیم.
+            </h2>
+            <p class="text-sm sm:text-base text-muted max-w-lg leading-relaxed">
+              برای دریافت مشاوره تخصصی در زمینه طراحی، نظارت یا اجرای پروژه‌های ساختمانی، با ما در تماس باشید یا فرم روبرو را تکمیل کنید.
+            </p>
+          </div>
+
+          <!-- Official Brand & Contact Card (Single-Column on Mobile, Zero Overflow, No Logo Box) -->
+          <div class="w-full max-w-full box-border p-5 sm:p-7 rounded-3xl bg-slateDark border border-emeraldBrand/35 space-y-5 overflow-hidden shadow-xl">
+            <div class="min-w-0 space-y-1.5">
+              <h3 class="text-xl sm:text-2xl font-black text-cream">مهدی علیشاه</h3>
+              <p class="text-xs sm:text-sm font-semibold text-emeraldLight leading-relaxed whitespace-normal break-words">
+                طراح و مجری پروژه‌های ساختمانی • طراحی، نظارت، اجرا
+              </p>
+              <div class="pt-1">
+                <span class="inline-block px-3 py-1.5 rounded-xl bg-emeraldBrand/15 border border-emeraldBrand/30 text-xs sm:text-sm font-bold text-cream break-words">
+                  مجریان: مهدی علیشاه و محمد سعید الماسی
+                </span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-white/10">
+              <!-- Office Address -->
+              <div class="flex items-start gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-xl bg-white/5 text-emeraldLight flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[11px] text-muted">آدرس دفتر</div>
+                  <div class="text-sm font-bold text-cream mt-0.5 break-words">استادان، کوی ۱۷</div>
+                </div>
+              </div>
+
+              <!-- Phone with Copy & Direct Call (dir="ltr" isolated) -->
+              <div class="flex items-start gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-xl bg-white/5 text-emeraldLight flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  </svg>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="text-[11px] text-muted">شماره تماس مستقیم</div>
+                  <div class="flex flex-wrap items-center gap-2 mt-0.5">
+                    <a href="tel:09142686863" class="text-sm font-extrabold text-cream hover:text-emeraldLight transition-colors shrink-0">
+                      <span dir="ltr" class="inline-block">0914-268-6863</span>
+                    </a>
+                    <button type="button" onclick="copyPhoneNumber()" class="px-2.5 py-0.5 rounded-md bg-white/10 hover:bg-emeraldBrand text-[11px] font-semibold text-cream transition-colors cursor-pointer shrink-0">
+                      کپی
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Left Column: Interactive Consultation Form -->
+        <div class="lg:col-span-6 min-w-0">
+          <form id="footer-consultation-form" onsubmit="handleFormSubmit(event)" class="w-full max-w-full box-border p-5 sm:p-8 rounded-3xl bg-charcoal border border-white/10 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-lg sm:text-xl font-extrabold text-cream">ثبت درخواست مشاوره و بازدید</h3>
+              <span class="text-xs text-emeraldLight font-semibold shrink-0">پاسخگویی سریع</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-muted mb-1.5">نام و نام خانوادگی *</label>
+                <input type="text" required placeholder="مثلاً: مهندس علی رضایی" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream placeholder-white/30 focus:outline-none focus:border-emeraldBrand transition-colors" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-muted mb-1.5">شماره تماس *</label>
+                <input type="tel" dir="ltr" required placeholder="0914-000-0000" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream text-right placeholder-white/30 focus:outline-none focus:border-emeraldBrand transition-colors" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-muted mb-1.5">نوع خدمات مورد نیاز</label>
+                <select id="service-select" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream focus:outline-none focus:border-emeraldBrand transition-colors">
+                  <option value="طراحی، نظارت و اجرا (پکیج کامل)">طراحی، نظارت و اجرا (پکیج کامل)</option>
+                  <option value="طراحی معماری و داخلی">طراحی معماری و داخلی</option>
+                  <option value="نظارت مهندسی پروژه">نظارت مهندسی پروژه</option>
+                  <option value="اجرای صفر تا صد پروژه">اجرای صفر تا صد پروژه</option>
+                  <option value="بازسازی و نوسازی">بازسازی و نوسازی</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-muted mb-1.5">متراژ تقریبی یا موقعیت ملک</label>
+                <input type="text" placeholder="مثلاً: ۳۵۰ متر، استادان" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream placeholder-white/30 focus:outline-none focus:border-emeraldBrand transition-colors" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-muted mb-1.5">توضیحات کوتاه پروژه (اختیاری)</label>
+              <textarea rows="3" placeholder="توضیحات خود را درباره زمین، اسکلت یا بازسازی بنویسید..." class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream placeholder-white/30 focus:outline-none focus:border-emeraldBrand transition-colors"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-2xl bg-emeraldBrand hover:bg-emeraldLight text-white font-bold text-sm shadow-lg shadow-emeraldBrand/25 transition-all active:scale-[0.99] cursor-pointer">
+              ارسال درخواست مشاوره
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Executors Bar (No Logo Box) -->
+      <div class="pt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted text-center sm:text-right">
+        <div class="space-y-1">
+          <div class="text-cream/90 font-semibold">مجریان: مهدی علیشاه و محمد سعید الماسی</div>
+          <div>© ۱۴۰۵ مهدی علیشاه — طراح و مجری پروژه‌های ساختمانی. تمامی حقوق محفوظ است.</div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <span>دفتر: استادان، کوی ۱۷</span>
+          <span>•</span>
+          <span>پروژه فعال: گلشهر-امامزاده</span>
+          <span>•</span>
+          <a href="tel:09142686863" class="hover:text-cream transition-colors font-bold text-emeraldLight"><span dir="ltr" class="inline-block">0914-268-6863</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- CONSULTATION MODAL DIALOG                                             -->
+  <!-- ===================================================================== -->
+  <div id="consultation-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/85 backdrop-blur-md">
+    <div class="relative w-full max-w-lg rounded-3xl bg-charcoal border border-white/15 p-6 sm:p-8 shadow-2xl">
+      <button onclick="closeConsultationModal()" aria-label="بستن پنجره" class="absolute top-5 left-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 text-muted hover:text-cream flex items-center justify-center cursor-pointer">
+        ✕
+      </button>
+
+      <div class="space-y-2 mb-6">
+        <span class="text-xs font-bold text-emeraldLight">مشاوره مستقیم با تیم مهندسی</span>
+        <h3 class="text-2xl font-black text-cream">درخواست مشاوره و برآورد</h3>
+        <p class="text-xs text-muted">مجریان: مهدی علیشاه و محمد سعید الماسی — اطلاعات خود را وارد کنید تا با شما تماس بگیریم.</p>
+      </div>
+
+      <form onsubmit="handleModalSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-medium text-muted mb-1">نام و نام خانوادگی *</label>
+          <input type="text" required placeholder="نام شما" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream focus:outline-none focus:border-emeraldBrand" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-muted mb-1">شماره تماس *</label>
+          <input type="tel" dir="ltr" required placeholder="0914-000-0000" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream text-right focus:outline-none focus:border-emeraldBrand" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-muted mb-1">موضوع مشاوره</label>
+          <input id="modal-topic-input" type="text" value="طراحی، نظارت و اجرا" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-cream focus:outline-none focus:border-emeraldBrand" />
+        </div>
+
+        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+          <button type="submit" class="flex-1 py-3 rounded-xl bg-emeraldBrand hover:bg-emeraldLight text-white font-bold text-sm transition-all cursor-pointer">
+            ثبت درخواست
+          </button>
+          <a href="tel:09142686863" class="py-3 px-5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-cream font-bold text-sm text-center transition-all flex items-center justify-center gap-1.5">
+            <span>تماس:</span>
+            <span dir="ltr" class="inline-block">0914-268-6863</span>
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOM TOAST NOTIFICATION (REPLACING ALERT)                           -->
+  <!-- ===================================================================== -->
+  <div id="toast-box" class="fixed bottom-6 left-6 z-50 translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="px-5 py-3.5 rounded-2xl bg-emeraldBrand text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-3">
+      <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
+      <span id="toast-message">درخواست شما با موفقیت ثبت شد!</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    // 6 Construction Stages Data
+    const stagesData = [
+      {
+        eyebrow: 'مرحله ۰۱ — پی‌ریزی و فونداسیون',
+        title: 'هر خانه از خاک و ریشه آغاز می‌شود.',
+        desc: 'خاک‌برداری اصولی، آرماتوربندی مهندسی و بتن‌ریزی استاندارد؛ زیربنای مستحکمی که امنیت و ماندگاری بنای شما را برای نسل‌ها تضمین می‌کند.',
+        day: '۰۰۱',
+        percent: '۰۲٪',
+        phase: 'پی‌ریزی و فونداسیون',
+        bpLabel: 'بخش فعال: فونداسیون و شالوده',
+        bpBadge: '۰۲٪ تکمیل',
+        progressWidth: '16.6%',
+        activeZones: ['bp-z1']
+      },
+      {
+        eyebrow: 'مرحله ۰۲ — اسکلت و سازه اصلی',
+        title: 'استحکام مهندسی، زیربنای آرامش شما.',
+        desc: 'اجرای دقیق ستون‌ها، تیرها و سقف‌های سازه‌ای با نظارت مستمر مهندسین محاسب و کنترل کیفیت جوش و بتن در تمامی طبقات.',
+        day: '۰۵۵',
+        percent: '۴۲٪',
+        phase: 'اسکلت و سازه',
+        bpLabel: 'بخش فعال: اسکلت و ستون‌های اصلی',
+        bpBadge: '۴۲٪ تکمیل',
+        progressWidth: '33.3%',
+        activeZones: ['bp-z1', 'bp-z2']
+      },
+      {
+        eyebrow: 'مرحله ۰۳ — سفت‌کاری و سقف',
+        title: 'آجر به آجر، طبقه به طبقه با دقت.',
+        desc: 'دیوارچینی عایق صوت و حرارت، اجرای شیب‌بندی سقف و زیرساخت‌های تأسیسات مکانیکی و برقی مطابق با استانداردهای روز.',
+        day: '۱۲۰',
+        percent: '۷۵٪',
+        phase: 'سفت‌کاری و سقف',
+        bpLabel: 'بخش فعال: دیوارچینی و سقف طبقات',
+        bpBadge: '۷۵٪ تکمیل',
+        progressWidth: '50%',
+        activeZones: ['bp-z1', 'bp-z2', 'bp-z3']
+      },
+      {
+        eyebrow: 'مرحله ۰۴ — نما و نازک‌کاری',
+        title: 'ساخته‌شده تا کوچک‌ترین جزئیات.',
+        desc: 'اجرای نمای مدرن، پنجره‌های دوجداره عایق، گچ‌کاری، کف‌سازی و ظرافت‌های معماری که هویت بصری ساختمان را شکل می‌دهند.',
+        day: '۱۸۵',
+        percent: '۹۰٪',
+        phase: 'نما و نازک‌کاری',
+        bpLabel: 'بخش فعال: نمای مدرن و تراس‌ها',
+        bpBadge: '۹۰٪ تکمیل',
+        progressWidth: '72%',
+        activeZones: ['bp-z1', 'bp-z2', 'bp-z3', 'bp-z4']
+      },
+      {
+        eyebrow: 'مرحله ۰۵ — طراحی داخلی و نورپردازی',
+        title: 'قدم به فصل تازه‌ای از زندگی بگذارید.',
+        desc: 'اجرای کابینت، کمدها، نورپردازی خطی و چیدمان فضاهای داخلی با متریال‌های گرم و طبیعی برای خلق محیطی دلنشین.',
+        day: '۲۲۰',
+        percent: '۹۸٪',
+        phase: 'طراحی داخلی',
+        bpLabel: 'بخش فعال: فضاهای داخلی و نورپردازی',
+        bpBadge: '۹۸٪ تکمیل',
+        progressWidth: '88%',
+        activeZones: ['bp-z1', 'bp-z2', 'bp-z3', 'bp-z4']
+      },
+      {
+        eyebrow: 'مرحله ۰۶ — تکمیل نهایی و تحویل کلید',
+        title: 'به خانه خوش آمدید.',
+        desc: 'از نخستین خط نقشه تا لحظه تحویل کلید در دستان شما؛ پروژه‌ای آماده زندگی با تضمین کیفیت طراحی، نظارت و اجرا.',
+        day: '۲۴۰',
+        percent: '۱۰۰٪',
+        phase: 'تحویل کلید',
+        bpLabel: 'تکمیل کامل پلان و محوطه',
+        bpBadge: '۱۰۰٪ آماده تحویل',
+        progressWidth: '100%',
+        activeZones: ['bp-z1', 'bp-z2', 'bp-z3', 'bp-z4', 'bp-z5']
+      }
+    ];
+
+    let currentStage = 0;
+    let autoplayInterval = null;
+    let isAutoplay = true;
+
+    function setStage(index) {
+      currentStage = (index + stagesData.length) % stagesData.length;
+      const data = stagesData[currentStage];
+
+      // Update Background Images
+      document.querySelectorAll('.hero-bg-img').forEach((img, idx) => {
+        if (idx === currentStage) {
+          img.classList.add('hero-bg-active');
+        } else {
+          img.classList.remove('hero-bg-active');
+        }
+      });
+
+      // Update Editorial Texts
+      document.getElementById('hero-eyebrow').textContent = data.eyebrow;
+      document.getElementById('hero-title').textContent = data.title;
+      document.getElementById('hero-desc').textContent = data.desc;
+
+      // Update Bottom Metrics
+      document.getElementById('metric-day').textContent = data.day;
+      document.getElementById('metric-percent').textContent = data.percent;
+      document.getElementById('metric-phase').textContent = data.phase;
+      document.getElementById('progress-line').style.width = data.progressWidth;
+
+      // Update Blueprint Widget
+      document.getElementById('bp-zone-label').textContent = data.bpLabel;
+      document.getElementById('bp-badge').textContent = data.bpBadge;
+
+      const allZones = ['bp-z1', 'bp-z2', 'bp-z3', 'bp-z4', 'bp-z5'];
+      allZones.forEach((zoneId) => {
+        const el = document.getElementById(zoneId);
+        if (!el) return;
+        if (data.activeZones.includes(zoneId)) {
+          el.setAttribute('fill', 'rgba(19, 141, 117, 0.28)');
+          el.setAttribute('stroke', '#19b394');
+        } else {
+          el.setAttribute('fill', 'rgba(255, 255, 255, 0.03)');
+          el.setAttribute('stroke', 'rgba(255, 255, 255, 0.22)');
+        }
+      });
+
+      // Update Stage Tabs Styling
+      document.querySelectorAll('.stage-tab').forEach((tab, idx) => {
+        if (idx === currentStage) {
+          tab.className = 'stage-tab px-3 py-2 rounded-xl text-xs font-bold border border-emeraldLight bg-emeraldBrand text-white shadow-lg shadow-emeraldBrand/25 transition-all text-center cursor-pointer';
+        } else {
+          tab.className = 'stage-tab px-3 py-2 rounded-xl text-xs font-bold border border-white/10 bg-white/5 text-muted hover:text-cream hover:bg-white/10 transition-all text-center cursor-pointer';
+        }
+      });
+    }
+
+    function nextStage() {
+      setStage(currentStage + 1);
+    }
+
+    function prevStage() {
+      setStage(currentStage - 1);
+    }
+
+    function startAutoplay() {
+      stopAutoplay();
+      autoplayInterval = setInterval(() => {
+        nextStage();
+      }, 5000);
+      isAutoplay = true;
+      const btn = document.getElementById('autoplay-btn');
+      if (btn) btn.textContent = 'توقف خودکار';
+    }
+
+    function stopAutoplay() {
+      if (autoplayInterval) {
+        clearInterval(autoplayInterval);
+        autoplayInterval = null;
+      }
+      isAutoplay = false;
+      const btn = document.getElementById('autoplay-btn');
+      if (btn) btn.textContent = 'پخش خودکار';
+    }
+
+    function toggleAutoplay() {
+      if (isAutoplay) {
+        stopAutoplay();
+      } else {
+        startAutoplay();
+      }
+    }
+
+    // Mobile Navigation Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Project Gallery Filtering
+    function filterProjects(category, activeBtn) {
+      document.querySelectorAll('.proj-filter').forEach((btn) => {
+        btn.classList.remove('bg-emeraldBrand', 'text-white');
+        btn.classList.add('bg-white/5', 'text-muted');
+      });
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-white/5', 'text-muted');
+        activeBtn.classList.add('bg-emeraldBrand', 'text-white');
+      }
+
+      document.querySelectorAll('.project-card').forEach((card) => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Consultation Modal Controls
+    function openConsultationModal(topic) {
+      const modal = document.getElementById('consultation-modal');
+      const topicInput = document.getElementById('modal-topic-input');
+      if (topic && topicInput) {
+        topicInput.value = topic;
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeConsultationModal() {
+      const modal = document.getElementById('consultation-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Custom Toast Notification Helper
+    function showToast(msg) {
+      const toast = document.getElementById('toast-box');
+      const toastText = document.getElementById('toast-message');
+      toastText.textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 4000);
+    }
+
+    // Form Submission Handlers
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('درخواست مشاوره شما ثبت شد. کارشناسان ما به زودی تماس می‌گیرند.');
+    }
+
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      closeConsultationModal();
+      showToast('درخواست شما با موفقیت ثبت شد. سپاس از اعتماد شما!');
+    }
+
+    // Clipboard Copy for Phone Number (using execCommand fallback)
+    function copyPhoneNumber() {
+      const tempInput = document.createElement('input');
+      tempInput.value = '09142686863';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('شماره تماس 0914-268-6863 در حافظه کپی شد.');
+      } catch (err) {
+        showToast('شماره تماس: 0914-268-6863');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Initialize on Window Load
+    window.onload = function () {
+      setStage(0);
+      startAutoplay();
+    };
+  </script>
+</body>
+</html>
